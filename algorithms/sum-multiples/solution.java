@@ -1,21 +1,13 @@
 class Solution {
-    public int[] twoSum(int[] nums, int target) {
-        int i = 0;
-        int n = nums.length;
+    public int sumOfMultiples(int n) {
+        int  sum = 0;
+        for (int i = 1 ; i<=n ; i++ ) {
+            if (i%3==0 || i%5 == 0 || i%7 == 0 ){
+                sum+=i;
 
-        while (i<n){
-            for (int j = i+1; j<n; j++){
-                int temp = nums[i] + nums[j];
-                if ( temp == target){
-                    int [] out = {i,j};
-                    return out ;
-                }
             }
-            i++;
         }
-
-
+        return sum;
         
-        return new int[]{};  
     }
 }
